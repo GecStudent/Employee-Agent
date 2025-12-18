@@ -1,0 +1,21 @@
+# Basic usage
+cargo run -- 192.168.1.100
+
+# High quality 60fps streaming
+cargo run -- 192.168.1.100 7878 --fps 60 --quality 95
+
+# Low bandwidth mode
+cargo run -- 192.168.1.100 7878 --fps 15 --quality 50
+
+# Disable compression and adaptive quality
+cargo run -- 192.168.1.100 --no-compression --no-adaptive
+
+
+# Build the project
+cargo build --release
+
+# Run directly (after building)
+./target/release/streaming-sender 192.168.1.100
+
+# Or run with cargo (development)
+cargo run -- 192.168.1.100
